@@ -1,0 +1,47 @@
+.gradient-banner {
+  height: 70px;
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #003cff, #00cfff, #9c27b0, #ff1744, #ff9800);
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+.banner-text {
+  padding: 0 20px;
+}
+/* Default tab content styling */
+.tab-content-custom {
+  background-color: #ffffff;
+  color: #000;
+}
+/* Make background black and text white when "Summary" is active */
+/* .nav-tabs .nav-item.show .nav-link,
+.nav-tabs .nav-link.active {
+  background-color: #3747DE !important;
+  color: #fff !important;
+} */
+.underline-tabs .nav-link {
+  color: #333;
+  font-weight: 500;
+  border: none;
+  font-size: 14px;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  padding: 0.8rem 1rem;
+}
+
+.underline-tabs .nav-link.active {
+  border-bottom: 3px solid #2f3cff;
+  color: #2f3cff;
+  background-color: transparent;
+}
+.downloadbg{
+  background-image: url('/src/assets/downloadbg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+}

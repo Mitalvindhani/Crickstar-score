@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.27a02dfa.css",
+    "main.js": "/static/js/main.6b898153.js",
+    "static/js/453.4ea7eb9b.chunk.js": "/static/js/453.4ea7eb9b.chunk.js",
+    "static/media/game.png": "/static/media/game.6dff696bf73c78da8971.png",
+    "static/media/runout.png": "/static/media/runout.3b84cbb727ed6dd2f174.png",
+    "static/media/app_dwnl.png": "/static/media/app_dwnl.0d68e6f11f6bcb739d70.png",
+    "index.html": "/index.html",
+    "main.27a02dfa.css.map": "/static/css/main.27a02dfa.css.map",
+    "main.6b898153.js.map": "/static/js/main.6b898153.js.map",
+    "453.4ea7eb9b.chunk.js.map": "/static/js/453.4ea7eb9b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.27a02dfa.css",
+    "static/js/main.6b898153.js"
+  ]
+}

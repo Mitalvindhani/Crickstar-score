@@ -1,0 +1,176 @@
+/* Mobile-first responsive rules for Crickstar
+   - Keeps existing styles but adjusts layout at breakpoints
+   - Breakpoints: 480px (small phones), 768px (tablets), 1024px (small desktops), 1280px (large)
+*/
+
+:root {
+  --container-padding: 16px;
+  --card-radius: 20px;
+  --muted: #717171;
+}
+
+/* Base: small phones (default) */
+.all-match {
+  padding: 0 var(--container-padding);
+}
+
+.match-card {
+  border-radius: var(--card-radius);
+  padding: 12px;
+}
+
+.match-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+  text-align: center;
+  padding: 8px 4px;
+}
+
+.header-text,
+.header-text-left,
+.header-text-right {
+  font-size: 14px;
+}
+
+.status-tab {
+  padding: 6px 12px;
+}
+
+.team-row-all {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+  padding: 8px;
+}
+
+.team-left,
+.team-right {
+  padding: 6px 0;
+  width: 100%;
+}
+
+.logo-and-name,
+.logo-and-name-right {
+  gap: 10px;
+}
+
+.team-logo {
+  width: 40px;
+  height: 40px;
+}
+
+.team-name-allmatch {
+  font-size: 16px;
+  width: auto;
+}
+
+.team-score-all,
+.team-over-all {
+  font-size: 16px;
+}
+
+.footer {
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* Small phones / large phones */
+@media (min-width: 480px) {
+  :root {
+    --container-padding: 18px;
+  }
+  .team-logo {
+    width: 44px;
+    height: 44px;
+  }
+  .match-card {
+    padding: 14px;
+  }
+  .all-match-text {
+    font-size: 22px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 1024px) {
+  :root {
+    --container-padding: 20px;
+  }
+  .all-match {
+    padding: 0 var(--container-padding);
+  }
+
+  .match-header {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    padding: 10px 12px;
+  }
+
+  .header-text,
+  .header-text-left,
+  .header-text-right {
+    font-size: 15px;
+  }
+
+  .team-row-all {
+    flex-direction: row;
+    align-items: center;
+    gap: 0;
+    padding: 0 12px 12px 12px;
+  }
+
+  .team-left {
+    padding-right: 12px;
+  }
+  .team-right {
+    padding-left: 12px;
+  }
+
+  .logo-and-name {
+    gap: 14px;
+  }
+
+  .team-logo {
+    width: 48px;
+    height: 48px;
+  }
+  .team-name-allmatch {
+    font-size: 18px;
+  }
+  .team-score-all,
+  .team-over-all {
+    font-size: 18px;
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1280px) {
+  .match-card {
+    max-width: 960px;
+  }
+  .team-logo {
+    width: 64px;
+    height: 64px;
+  }
+  .team-name-allmatch {
+    font-size: 22px;
+  }
+}
+
+/* Accessibility: reduce motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+/* Helpers for text wrap and truncation */
+.truncate-1 {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
